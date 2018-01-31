@@ -7,7 +7,9 @@ at each topic you can change the status depend on your knowledge about the topic
 > - :white_check_mark: : Already knew/learn about it
 
 ```
-When you  "already knew/learn about it", you can add the self-grade about your level by add the color
+When you  "already knew/learn about it", you can add the self-grade about your 
+
+level by add the color
 ```
 kyu (your current level) | Ability
 --- | --- |
