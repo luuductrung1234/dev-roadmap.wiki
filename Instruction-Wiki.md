@@ -21,6 +21,69 @@ kyu (your current level) | Ability
  :blue_book:  `Judan` | have recognition from a nother people that you're an expert of this topic, people talk about you when they learn/discuss/search this topic |
 
 ## Example:
+`Before`
+<table>
+        <tr>
+            <th>Status</th>
+            <th>Topic</th>
+            <th>Level</th>
+            <th>Process</th>
+            <th>Type</th>
+            <th>Item</th>
+            <th>Reconition</th>
+            <th>Start Date</th>
+        </tr>
+        <tr>
+            <td rowspan="2"> :black_square_button: </td>
+            <td rowspan="2"> <b>CS - core knowledge in Computer Science</b> <em>(alternate for the "Data Structure and Algorithms" in image above)</em> </td>
+            <td rowspan="2"> :notebook:  </td>
+            <td><b>no started</b></td>
+            <td>Path</td>
+            <td><a href="https://github.com/luuductrung1234/computer-science">my CS roadmap</a></td>
+            <td>Certificate</td>
+            <td>1-Fer-2018</td>
+        </tr>
+        <tr>
+            <td><b>daily view</b></td>
+            <td>Resource</td>
+            <td><a href="https://trello.com/c/Vn0uUd2n">my <b>private</b> CS resource list</a></td>
+            <td> --- </td>
+            <td> --- </td>
+        </tr>
+</table>
+
+`after learn and apply your knowledge`
+<table>
+        <tr>
+            <th>Status</th>
+            <th>Topic</th>
+            <th>Level</th>
+            <th>Process</th>
+            <th>Type</th>
+            <th>Item</th>
+            <th>Reconition</th>
+            <th>Start Date</th>
+        </tr>
+        <tr>
+            <td rowspan="2"> :white_check_mark: </td>
+            <td rowspan="2"> <b>CS - core knowledge in Computer Science</b> <em>(alternate for the "Data Structure and Algorithms" in image above)</em> </td>
+            <td rowspan="2"> :green_book:  </td>
+            <td><b>no started</b></td>
+            <td>Path</td>
+            <td><a href="https://github.com/luuductrung1234/computer-science">my CS roadmap</a></td>
+            <td>Certificate</td>
+            <td>1-Fer-2018</td>
+        </tr>
+        <tr>
+            <td><b>daily view</b></td>
+            <td>Resource</td>
+            <td><a href="https://trello.com/c/Vn0uUd2n">my <b>private</b> CS resource list</a></td>
+            <td> --- </td>
+            <td> --- </td>
+        </tr>
+</table>
+
+`Now you have a CS knowledge and seft-grade at level 3 (Godan)`
 
 
 ---
