@@ -1,4 +1,4 @@
-### **How to track?**
+## **How to track?**
 ```
 at each topic you can change the status depend on your knowledge about the topic
 ```
@@ -18,9 +18,9 @@ kyu (your current level) | Ability
  :closed_book:  `Kudan` | use it in a lot of (3->n) big project, confidence to say you're an expert of this topic, talk about it in talk-show, can hack/change it's core |
  :blue_book:  `Judan` | have recognition from a nother people that you're an expert of this topic, people talk about you when they learn/discuss/search this topic |
 
-### Example
+## Example:
 
 
 ---
-### Notice:
+## Notice:
 Don't worry, I'd added this instruction in each place you need to manipulate your tracking.
