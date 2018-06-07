@@ -4,7 +4,7 @@ at each topic you can change the status depend on your knowledge about the topic
 ```
 > - :black_square_button: : no idea about it
 > - :white_square_button: :  Know what it is, take it soon
-> - :white_check_mark: : Already knew/learn about it
+> - :white_check_mark: : Have already known/learnt about it
 
 ```
 When you  "already knew/learn about it", you can add the self-grade about your 
