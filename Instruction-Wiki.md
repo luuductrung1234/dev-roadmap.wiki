@@ -88,4 +88,5 @@ kyu (your current level) | Ability
 
 ---
 ## Notice:
-Don't worry, I'd added this instruction in each place you need to manipulate your tracking.
+- Don't worry, I'd added this instruction in each place you need to manipulate your tracking.
+- I use "Dan" in martial art, because it make a little bit engaging
